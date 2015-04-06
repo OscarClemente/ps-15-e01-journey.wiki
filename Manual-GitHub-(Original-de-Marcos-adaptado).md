@@ -30,10 +30,13 @@ Para que vuestra rama aparezca en el remoto:
 * Pulsad Push
 Ahora ya tendréis vuestra rama creada y podréis programar ahí y subir vuestros cambios en ella.
 
-[A partir de aquí esta sin acabar]
+
 ## Desarrollar
 
-Ahora que estamos en la nueva rama creada, nuestros cambios no afectarán a los de los demás, porque los demás estarán desarrollando sus módulos en sus correspondientes ramas. Es importante que cada día confirméis vuestros cambios y los subáis al servidor remoto para tener "una copia de seguridad". Subir los cambios al servidor remoto no supone confirmar los cambios de vuestra rama a la rama principal, sino subir todos los cambios que habéis hecho en vuestra rama local a la misma rama pero en remoto.
+Ahora que estamos en la nueva rama creada, nuestros cambios no afectarán a los de los demás, porque los demás estarán desarrollando en sus correspondientes ramas. Es importante que cada día confirméis vuestros cambios y los subáis al servidor remoto para tener "una copia de seguridad". Subir los cambios al servidor remoto no supone confirmar los cambios de vuestra rama a la rama principal, sino subir todos los cambios que habéis hecho en vuestra rama local a la misma rama pero en remoto.
+
+
+[A partir de aquí esta sin acabar]
 
 Confirmar los cambios que se han hecho en un determinado momento: Click derecho dentro de la carpeta del proyecto -> Git Commit -> "nombre_de_vuestra_rama". Tened cuidado y que en este nombre de la rama no aparezca el master. Si aparece la rama master quiere decir que no os habéis movido a vuestra rama, y por lo tanto deberéis crearla (si no la habíais creado anteriormente) y moveros a ella con Switch/Checkout. Seleccionar las opciones Set author y Set author date. También es importante que os fijéis en la tabla que aparece abajo y seleccionar todos los ficheros (si no están ya seleccionados previamente) que habéis modificado. IMPORTANTE: Es muy recomendable que no confirméis algo cuando no compila, sólo hacerlo en caso de que os tengáis que iros y tengáis en este momento algo que no compila.
 Subir los cambios (todos los commit que habéis hecho) al servidor remoto: Click derecho dentro de la carpeta del proyecto -> TortoiseGit -> Push -> OK.
