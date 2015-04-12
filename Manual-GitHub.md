@@ -54,3 +54,5 @@ IMPORTANTE: Es muy recomendable que no confirméis algo cuando no compila, sólo
 [Por acabar]
 ## Aplicar los cambios a la rama principal
 
+
+## Actualizar tu rama con la central
