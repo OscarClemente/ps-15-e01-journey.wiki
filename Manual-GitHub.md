@@ -43,7 +43,7 @@ Desde Android Studio hay dos opciones para subir datos, el commit y el push.
 
 ## ¿Cómo guardar los cambios?
 
-Para guardar los cambios una vez que hayáis acabado de programar teneis que ir a _VCS->Commit Changes_... (Atajo Ctrl-K)
+Para guardar los cambios una vez que hayáis acabado de programar teneis que ir a            _VCS->Commit Changes_... (Atajo Ctrl-K)
 ![](http://i.gyazo.com/56461d1c406baebab04b99a3ff3af285.png)
 
 En la sección _Commit Message_ podéis poner un mensaje para describir la subida. 
