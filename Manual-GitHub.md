@@ -24,7 +24,7 @@ Antes de nada descargad todos los cambios (por si algún otro ha hecho cambios s
 * Para crear una nueva rama sobre el master VCS->Git->_Branches_...->_New Branch_->Introducid vuestro nombre (Primera letra en mayúscula por favor) 
 * Hacer click en OK
 Para que vuestra rama aparezca en el remoto: 
-* Id a VCS->Git->_Push _
+* Id a VCS->Git-> _Push _
 * En la ventana que aparece marcad la opcion de _Push current branch to alternative branch_ 
 ![](http://i.gyazo.com/3fb7081fcc65d4b305a4ff49de494c67.png)
 * Pulsad _Push_
